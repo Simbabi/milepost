@@ -15,7 +15,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsc",
+    "build": "node initiate && tsc",
     "prepublishOnly": "npm run build"
   },
   "publishConfig": {
